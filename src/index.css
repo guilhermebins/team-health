@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+body {
+  margin: 0;
+  font-family: "Inter", "Segoe UI", Roboto, sans-serif;
+}
+
+@keyframes tricolorFlow {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.tricolor-animated-bg {
+  background: linear-gradient(120deg, rgb(14 165 233 / 50%), rgb(168 85 247 / 50%), rgb(234 179 8 / 50%));
+  background-size: 200% 200%;
+  animation: tricolorFlow 1.5s ease-in-out infinite;
+}
